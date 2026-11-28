@@ -12,13 +12,13 @@ Sistema web para gestão clínica composto por uma API REST em Java (Spring Boot
 4. [Arquitetura e camadas](#4-arquitetura-e-camadas)
 5. [Tecnologias e ferramentas](#5-tecnologias-e-ferramentas)
 6. [Equipe](#6-equipe)
-7. [Notas sobre o uso de IA Generativa (IAG)](#6-notas-sobre-o-uso-de-ia-generativa-iag)
+7. [Notas sobre o uso de IA Generativa (IAG)](#7-notas-sobre-o-uso-de-ia-generativa-iag)
 
 ---
 
 ## 1. O que é
 
-O **PortClinic** é uma aplicação voltada ao gerenciamento de clínicas, dividida entre um serviço backend (`Backend-Portclinic-main`) e uma interface web (`front-portclinic-main`)[cite: 1, 2]. O projeto organiza entidades do domínio clínico — **Pacientes**, **Profissionais** e **Agendamentos** — integrando formulários, listagens, rotas de navegação e serviços HTTP[cite: 1, 2].
+O **PortClinic** é uma aplicação voltada ao gerenciamento de clínicas, dividida entre um serviço backend (`Backend-Portclinic-main`) e uma interface web (`front-portclinic-main`). O projeto organiza entidades do domínio clínico — **Pacientes**, **Profissionais** e **Agendamentos** — integrando formulários, listagens, rotas de navegação e serviços HTTP.
 
 ---
 
@@ -26,19 +26,20 @@ O **PortClinic** é uma aplicação voltada ao gerenciamento de clínicas, divid
 
 O sistema divide suas responsabilidades entre o processamento e exposição de endpoints no backend e a interação visual no frontend, abrangendo os seguintes módulos:
 
-* **Gestão de Pacientes:** O módulo cobre todo o fluxo de dados do paciente, estruturado no backend através da entidade `Paciente`, do repositório `PacienteRepository`, da camada de serviço `PacienteService` e do controlador REST `PacienteController`[cite: 1]. Na interface web, o gerenciamento ocorre por meio das telas de listagem (`paciente-lista`) e formulário (`pacientes-form`), apoiadas pelo modelo `paciente.ts`, pelo serviço HTTP `paciente.service.ts` e pelo pipe de formatação de CPF (`cpf-pipe.ts`)[cite: 2].
-* **Gestão de Profissionais:** Assim como os pacientes, o cadastro e a consulta de profissionais contam com persistência e exposição de rotas no servidor (`Profissional`, `ProfissionalRepository`, `ProfissionalService` e `ProfissionalController`)[cite: 1], integrados no cliente web às páginas `profissional-lista` e `profissional-form`, utilizando `profissional.ts` e `profissional.service.ts`[cite: 2].
+* **Gestão de Pacientes:** O módulo cobre todo o fluxo de dados do paciente, estruturado no backend através da entidade `Paciente`, do repositório `PacienteRepository`, da camada de serviço `PacienteService` e do controlador REST `PacienteController`. Na interface web, o gerenciamento ocorre por meio das telas de listagem (`paciente-lista`) e formulário (`pacientes-form`), apoiadas pelo modelo `paciente.ts`, pelo serviço HTTP `paciente.service.ts` e pelo pipe de formatação de CPF (`cpf-pipe.ts`).
+* **Gestão de Profissionais:** Assim como os pacientes, o cadastro e a consulta de profissionais contam com persistência e exposição de rotas no servidor (`Profissional`, `ProfissionalRepository`, `ProfissionalService` e `ProfissionalController`), integrados no cliente web às páginas `profissional-lista` e `profissional-form`, utilizando `profissional.ts` e `profissional.service.ts`.
 
 No cliente web, o sistema também disponibiliza recursos específicos para a rotina operacional e navegação da clínica:
 
 * **Agendamentos:** Controle de marcações através do modelo `agendamento.ts`, comunicação via `agendamento.service.ts` e interfaces dedicadas para consulta (`agendamento-lista`) e preenchimento (`agendamento-form`).
-* **Painel e Utilitários de Interface:** Tela inicial (`dashboard`), componente visual reutilizável (`icone`), serviço de alertas/avisos (`notificacao.service.ts`), além de roteamento centralizado em `app.routes.ts` e estilização global em `styles.css`[cite: 2].
+* **Painel e Utilitários de Interface:** Tela inicial (`dashboard`), componente visual reutilizável (`icone`), serviço de alertas/avisos (`notificacao.service.ts`), além de roteamento centralizado em `app.routes.ts` e estilização global em `styles.css`.
 
 ---
 
+
 ## 3. Estrutura dos repositórios
 
-### Backend (`Backend-Portclinic-main`)
+### Backend [(Acesse aqui o repositório)](https://github.com/thurzzinho/Backend-Portclinic):
 
 ```text
 Backend-Portclinic-main/
@@ -72,7 +73,7 @@ Backend-Portclinic-main/
 
 
 
-### Frontend (`front-portclinic-main`)
+### Frontend [(Acesse aqui o repositório)](https://github.com/laizalay/front-portclinic):
 
 ```text
 front-portclinic-main/
